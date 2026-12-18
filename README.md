@@ -1,2 +1,2 @@
-# calisma-takip-ap-
+# calisma-takip-apı
 Python ile çalışma takip API'si
